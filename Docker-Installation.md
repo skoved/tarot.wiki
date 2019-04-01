@@ -5,3 +5,9 @@
 - [Docker for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
 
 I'm on version 18.09 but I'm sure any version close to this will be fine. Make sure that you can run the docker hello-world properly before moving on.
+
+**For Linux:** After Docker is installed run this command to start docker (if you don't do this docker won't work)
+`sudo systemctl start docker`
+
+To verify that docker is installed correctly try this
+`sudo docker run hello-world`
