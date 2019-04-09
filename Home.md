@@ -2,5 +2,5 @@
 Welcome to the tarot wiki!
 
 ## Useful Pages
-* Docker page
-* Setup page
+* [Docker page](https://github.com/skoved/tarot/wiki/Docker-Installation)
+* [Setup page](https://github.com/skoved/tarot/wiki/Setup-Instructions)
