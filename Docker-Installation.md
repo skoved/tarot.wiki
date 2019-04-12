@@ -11,3 +11,9 @@ I'm on version 18.09 but I'm sure any version close to this will be fine. Make s
 
 To verify that docker is installed correctly try this
 `sudo docker run hello-world`
+
+## Adding current user to Docker user group
+This allows you to run docker commands without having to add sudo to the beginning (less typing is always better)
+
+## Installing docker-compose
+This is used to create and stand up all of the services. having docker installed and working is a pre-req
