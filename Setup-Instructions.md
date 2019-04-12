@@ -1,4 +1,5 @@
 **Setup Page**
+
 This page contains information on what is required to run and develop the Tarot web app
 
 ## Javascript
