@@ -7,3 +7,4 @@ This is the project contains two sub-projects. The server and the client for a t
 * [Docker page](https://github.com/skoved/tarot/wiki/Docker-Installation)
 * [Setup page](https://github.com/skoved/tarot/wiki/Setup-Instructions)
 * [Continuous Integration](https://github.com/skoved/tarot/wiki/Continuous-Integration-(CI))
+* [Project Structure](https://github.com/skoved/tarot/wiki/Project-Structure)
